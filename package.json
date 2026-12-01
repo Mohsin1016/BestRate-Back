@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node init && nodemon server.js",
-    "dev": "node init && nodemon server.js",
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js",
     "preinstall": "node dist/setup.js"
   },
   "keywords": [],
